@@ -2,6 +2,9 @@
 
 A modern, web application for browsing, rating, and reviewing books. Built with React, TypeScript, and Vite, this project demonstrates best practices in frontend development.
 
+# Live App Link
+https://book-recommendation-system-wheat.vercel.app
+
 ## Overview
 
 This book recommendation system allows users to:
