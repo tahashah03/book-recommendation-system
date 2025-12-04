@@ -1,0 +1,29 @@
+.book-list {
+  margin: 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+
+  @media (max-width: 768px) {
+    margin: 20px 16px;
+  }
+
+  &__tip {
+    color: var(--color-grey);
+    font-size: 1.2rem;
+  }
+
+  &__loading {
+    font-size: 1.8rem;
+    color: var(--color-text);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  &__error {
+    font-size: 1.8rem;
+    color: var(--color-red);
+    padding: 2rem;
+    text-align: center;
+  }
+}

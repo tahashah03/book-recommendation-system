@@ -1,0 +1,28 @@
+.rating {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+
+  &__star {
+    background: none;
+    padding: 0;
+    color: var(--color-yellow);
+
+    &:hover {
+      transform: scale(1.2);
+      color: var(--color-yellow-2);
+    }
+
+    //For click effect
+    &:active {
+      transform: scale(1.05);
+    }
+
+    // For keyboard navigation
+    &:focus-visible {
+      outline: 2px solid var(--color-yellow);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+  }
+}

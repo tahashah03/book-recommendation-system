@@ -1,0 +1,60 @@
+.review-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(var(--color-black), 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+.review-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  background: var(--color-black-2);
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(var(--color-black), 0.2);
+
+  &__title {
+    font-size: 1.6rem;
+    color: var(--color-text);
+  }
+
+  &__textarea {
+    background-color: var(--color-black-2);
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid var(--color-border);
+    border-radius: 6px;
+    font-size: 1.6rem;
+    font-family: inherit;
+    resize: vertical;
+    outline: none;
+
+    &:focus {
+      border-color: var(--color-blue);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+  }
+
+  &__close {
+    position: absolute;
+    background: none;
+    align-self: flex-end;
+    padding: 0;
+  }
+}

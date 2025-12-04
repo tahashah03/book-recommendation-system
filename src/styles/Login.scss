@@ -1,0 +1,142 @@
+.login-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--color-black);
+  padding: 20px;
+
+  &__card {
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 4.8rem;
+    width: 100%;
+    max-width: 42rem;
+
+    @media (max-width: 768px) {
+      padding: 1.8rem;
+    }
+  }
+
+  &__input-wrapper {
+    margin-bottom: 8px;
+  }
+
+  &__label {
+    display: block;
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+    color: var(--color-text);
+  }
+  &__username,
+  &__password {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 1.2rem 1.6rem;
+    border: 2px solid var(--color-border);
+    border-radius: 12px;
+    margin-bottom: 4px;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+    background-color: var(--color-black);
+    color: var(--color-text);
+    position: relative;
+
+    &:focus-within {
+      border-color: var(--color-blue);
+    }
+  }
+
+  &__password-toggle {
+    display: flex;
+    background: none;
+    border: none;
+  }
+
+  &__input {
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+    background-color: var(--color-black);
+    color: var(--color-text);
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  &__error {
+    font-size: 1.2rem;
+    color: var(--color-red);
+  }
+
+  &__checkbox {
+    margin-bottom: 2.4rem;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    &-input {
+      appearance: none;
+      width: 2rem;
+      height: 2rem;
+      border: 2px solid var(--color-border);
+      border-radius: 4px;
+      background-color: var(--color-black);
+      cursor: pointer;
+      position: relative;
+      transition: all 0.3s ease-in-out;
+      flex-shrink: 0;
+
+      &:hover {
+        border-color: var(--color-blue);
+      }
+
+      &:focus {
+        outline: 2px solid var(--color-blue);
+        outline-offset: 2px;
+      }
+
+      &:checked {
+        background-color: var(--color-blue);
+        border-color: var(--color-blue);
+      }
+
+      &:checked::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(45deg);
+        width: 5px;
+        height: 10px;
+        border: solid white;
+        border-width: 0 2px 2px 0;
+      }
+
+      &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+    }
+
+    &-label {
+      font-size: 1.6rem;
+      color: var(--color-text);
+    }
+  }
+
+  &__button {
+    width: 100%;
+    padding: 1.6rem;
+  }
+}
